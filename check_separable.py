@@ -1,6 +1,6 @@
-"""Sanity check: is the task learnable with this reservoir?
+"""check: is the task learnable with this reservoir?
 
-Fits the best possible linear read-out directly (ridge regression) instead of
+fits the best possible linear read-out directly (ridge regression) instead of
 by gradient descent, on raw V and on SpaRCe's thresholded x (fixed P50).
 """
 

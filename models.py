@@ -28,9 +28,9 @@ def one_hot(labels, n_classes=N_CLASSES):
 
 
 class Readout:
-    """Machinery shared by all read-outs.
+    """shared by all read-outs.
 
-    Each subclass must define:
+    each subclass must define:
       self.params : dict of name -> array   (the trainable parameters)
       self.lrs    : dict of name -> learning rate
       forward(V)  : outputs y, shape (batch, N_CLASSES)

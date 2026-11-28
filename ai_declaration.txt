@@ -1,0 +1,3 @@
+This reproduction was coded using the help of Anthropic's Claude.
+It was used to help understand the task and aid complicated parts of the implementation,
+It was also used to verify the results from training runs and to write the check_separable.py file.

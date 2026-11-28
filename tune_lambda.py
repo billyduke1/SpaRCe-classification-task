@@ -1,6 +1,6 @@
-"""Choose the L1 and L2 penalty strengths, which the paper does not give.
+"""choose the L1 and L2 penalty strengths, which the paper does not give.
 
-Trains ESN+L1 and ESN+L2 read-outs for several lambdas on a separate reservoir
+trains ESN+L1 and ESN+L2 read-outs for several lambdas on a separate reservoir
 (seed 100, not used in the main runs) and keeps the lambda with the best accuracy
 on held-out noisy presentations.
 """

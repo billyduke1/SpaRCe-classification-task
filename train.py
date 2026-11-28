@@ -1,10 +1,10 @@
-"""Step 6: train all read-outs and record learning curves for Figure 4A.
+"""train all read-outs and record learning curves for Figure 4A.
 
-Usage:
+usage:
     python train.py                         # full run: 5 seeds x 20000 minibatches
     python train.py --seeds 1 --batches 2000   # quick test
 
-Design choices (not specified in the paper):
+design choices (not specified in the paper):
   - all models train on the same minibatches (20 sequences, fresh noise each time)
   - test set: EVAL_DRAWS noisy presentations of every sequence, noise fixed per seed
   - evaluated every EVAL_EVERY minibatches
@@ -58,7 +58,7 @@ def make_models(V_train, lam_l1, lam_l2, seed):
 
 def train(models, res, odours, sequences, labels, rng, V_test, labels_test,
           n_batches=N_BATCHES, eval_every=EVAL_EVERY, verbose=True):
-    """Train every model on the same minibatches, evaluating on a fixed test set.
+    """train every model on the same minibatches, evaluating on a fixed test set.
 
     Returns a dict of arrays: "batch", "acc_<model>", "rmse_<model>", and
     "active" (SpaRCe's fraction of active nodes, if SpaRCe is one of the models).
@@ -96,7 +96,7 @@ def train(models, res, odours, sequences, labels, rng, V_test, labels_test,
 
 
 def run_seed(seed, odours, sequences, labels, lam, n_batches):
-    """One complete run: build a reservoir and models for this seed, then train."""
+    """complete run: build a reservoir and models for this seed, then train."""
     res = make_reservoir(odours, seed)
     rng = np.random.default_rng(1000 + seed)
 
